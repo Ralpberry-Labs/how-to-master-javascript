@@ -1,0 +1,6 @@
+title: "How to Master JavaScript: The Complete 2027 Roadmap"
+description: "How to master JavaScript in 2027: a staged roadmap from beginner to expert covering the core language, DOM, async and the event loop, TypeScript, Node.js, testing and tooling, with the best free and paid resources, projects and runnable checkpoint tests."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

@@ -1,0 +1,6 @@
+{
+  "name": "how-to-master-javascript-checkpoints",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
